@@ -26,6 +26,7 @@
     }
   },
   "polimassa": {
+    "desconto_maximo": 15,
     "abas_pedido": { "principal": true, "detalhes": true, "itens": true, "fotos": true },
     "autoatendimento": {
       "ativo": true,
