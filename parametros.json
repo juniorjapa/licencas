@@ -17,8 +17,8 @@
       "ativo": true,
       "nome_loja": "Plastex",
       "tabela": "012",
-      "condicao": "",
-      "transportadora": "",
+      "condicao": "001",
+      "transportadora": "000001",
       "cliente_padrao": "",
       "loja_padrao": ""
     }
