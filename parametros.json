@@ -1,0 +1,26 @@
+{
+  "_como_usar": {
+    "empresa": "Uma chave por empresa, igual à do licencas.json (ex.: plastex).",
+    "abas_pedido": "true = mostra a aba no pedido; false = esconde. Principal e Detalhes têm campos obrigatórios (condição, tabela, transportadora): só esconda se não forem usados. Itens e Fotos nunca ficam as duas escondidas.",
+    "autoatendimento.ativo": "true = mostra o botão Autoatendimento no menu principal.",
+    "autoatendimento.nome_loja": "Nome grande na tela inicial do tablet.",
+    "autoatendimento.tabela": "Tabela de preço (DA0_CODTAB) usada para quem não tem tabela no cadastro.",
+    "autoatendimento.condicao": "Condição de pagamento (E4_CODIGO) para quem não tem no cadastro.",
+    "autoatendimento.transportadora": "Transportadora (A4_COD) para quem não tem no cadastro.",
+    "autoatendimento.cliente_padrao": "Cliente (A1_COD) usado quando o comprador não tem cadastro; vazio = pede para procurar um vendedor.",
+    "autoatendimento.loja_padrao": "Loja (A1_LOJA) do cliente padrão.",
+    "quando_atualiza": "O app baixa este arquivo ao abrir o menu principal e a cada sincronização; sem internet usa a última cópia."
+  },
+  "plastex": {
+    "abas_pedido": { "principal": true, "detalhes": true, "itens": false, "fotos": true },
+    "autoatendimento": {
+      "ativo": true,
+      "nome_loja": "Plastex",
+      "tabela": "012",
+      "condicao": "",
+      "transportadora": "",
+      "cliente_padrao": "",
+      "loja_padrao": ""
+    }
+  }
+}
