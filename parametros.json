@@ -1,6 +1,7 @@
 {
   "_como_usar": {
     "empresa": "Uma chave por empresa, igual à do licencas.json (ex.: plastex).",
+    "desconto_maximo": "Desconto máximo (%) para vendedor sem limite próprio no cadastro (A3_XDMAXIM). O limite do vendedor, quando preenchido, vale mais.",
     "abas_pedido": "true = mostra a aba no pedido; false = esconde. Principal e Detalhes têm campos obrigatórios (condição, tabela, transportadora): só esconda se não forem usados. Itens e Fotos nunca ficam as duas escondidas.",
     "autoatendimento.ativo": "true = mostra o botão Autoatendimento no menu principal.",
     "autoatendimento.nome_loja": "Nome grande na tela inicial do tablet.",
@@ -12,6 +13,7 @@
     "quando_atualiza": "O app baixa este arquivo ao abrir o menu principal e a cada sincronização; sem internet usa a última cópia."
   },
   "plastex": {
+    "desconto_maximo": 15,
     "abas_pedido": { "principal": true, "detalhes": true, "itens": false, "fotos": true },
     "autoatendimento": {
       "ativo": true,
