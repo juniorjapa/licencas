@@ -24,5 +24,17 @@
       "cliente_padrao": "",
       "loja_padrao": ""
     }
+  },
+  "polimassa": {
+    "abas_pedido": { "principal": true, "detalhes": true, "itens": true, "fotos": true },
+    "autoatendimento": {
+      "ativo": true,
+      "nome_loja": "Polimassa",
+      "tabela": "001",
+      "condicao": "001",
+      "transportadora": "000040",
+      "cliente_padrao": "",
+      "loja_padrao": ""
+    }
   }
 }
