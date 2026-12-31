@@ -27,7 +27,7 @@
   },
   "polimassa": {
     "desconto_maximo": 15,
-    "abas_pedido": { "principal": true, "detalhes": true, "itens": true, "fotos": true },
+    "abas_pedido": { "principal": true, "detalhes": true, "itens": false, "fotos": true },
     "autoatendimento": {
       "ativo": true,
       "nome_loja": "Polimassa",
